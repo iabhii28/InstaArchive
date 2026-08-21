@@ -21,9 +21,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.abhii.instaarchive.R
 import com.abhii.instaarchive.ui.components.CommonTopBar
 import com.abhii.instaarchive.ui.components.SectionHeader
 import com.abhii.instaarchive.ui.components.SettingRowItem
@@ -57,16 +59,16 @@ fun AboutScreen(
                 ) {
                     Box(
                         modifier = Modifier
-                            .size(72.dp)
-                            .clip(RoundedCornerShape(18.dp))
+                            .size(64.dp)
+                            .clip(RoundedCornerShape(16.dp))
                             .background(MaterialTheme.colorScheme.surfaceVariant),
                         contentAlignment = Alignment.Center
                     ) {
                         Icon(
-                            imageVector = Icons.Outlined.Info,
+                            painter = painterResource(id = R.drawable.ic_app_logo),
                             contentDescription = null,
                             tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.size(36.dp)
+                            modifier = Modifier.size(32.dp)
                         )
                     }
 
@@ -82,7 +84,7 @@ fun AboutScreen(
                     Spacer(modifier = Modifier.height(4.dp))
 
                     Text(
-                        text = "Version 1.0 (Build 100)",
+                        text = "Version 1.0",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -123,7 +125,7 @@ fun AboutScreen(
                     icon = Icons.Outlined.Info,
                     title = "Version",
                     subtitle = "Current Version",
-                    value = "1.0 (100)",
+                    value = "1.0",
                     onClick = {}
                 )
             }
@@ -141,9 +143,9 @@ fun AboutScreen(
                 SettingRowItem(
                     icon = Icons.Outlined.Send,
                     title = "Telegram Channel",
-                    subtitle = "https://t.me/demo",
+                    subtitle = "Official Telegram channel",
                     onClick = {
-                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/demo"))
+                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/abhiiarchieve"))
                         try {
                             context.startActivity(intent)
                         } catch (e: Exception) {
@@ -157,9 +159,9 @@ fun AboutScreen(
                 SettingRowItem(
                     icon = Icons.Outlined.Code,
                     title = "GitHub Repository",
-                    subtitle = "https://github.com/demo",
+                    subtitle = "Official Github Repository",
                     onClick = {
-                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/demo"))
+                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/iabhii28/InstaArchive"))
                         try {
                             context.startActivity(intent)
                         } catch (e: Exception) {

@@ -1,20 +1,75 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Insta Archive
 
-# Run and deploy your AI Studio app
+<p align="center">
+  <strong>A modern Android toolkit for managing, inspecting, and comparing Instagram / Threads MetaConfig files.</strong>
+</p>
 
-This contains everything you need to run your app locally.
+<p align="center">
+  <a href="#features">Features</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#building-from-source">Build</a> •
+  <a href="#contributing">Contributing</a> •
+  <a href="#license">License</a>
+</p>
 
-View your app in AI Studio: https://ai.studio/apps/2912690a-7518-4373-932c-4ad055f1f08c
+---
 
-## Run Locally
+## Overview
 
-**Prerequisites:**  Node.js
+**Insta Archive** is an open-source Android utility designed for working with Instagram and Threads **MetaConfig files**.
 
+The application provides a collection of tools for importing, viewing, validating, comparing, merging, cleaning, and formatting JSON-based MetaConfig and ID mapping files.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The project is designed with a strong focus on:
+
+- Privacy
+- Local processing
+- Performance
+- Simplicity
+- Modern Android UI
+- Reliable file handling
+
+Your MetaConfig files are processed locally by the application for the core functionality.
+
+---
+
+## Features
+
+### MetaConfig Tools
+
+| Tool | Description |
+|------|-------------|
+| **Merge MetaConfig** | Merge multiple MetaConfig JSON files into a single file. |
+| **Compare MetaConfig** | Compare two MetaConfig files and identify changes. |
+| **MetaConfig Validator** | Validate MetaConfig JSON structure and detect invalid data. |
+| **MetaConfig Cleaner** | Clean unnecessary or redundant MetaConfig data. |
+| **MetaConfig Info** | Inspect information and statistics about a MetaConfig file. |
+
+### JSON Tools
+
+| Tool | Description |
+|------|-------------|
+| **JSON Viewer** | Browse JSON files in a structured, expandable interface. |
+| **JSON Formatter** | Format and beautify JSON files. |
+| **JSON Creator** | Create and export valid JSON files. |
+
+### Mapping Tools
+
+| Tool | Description |
+|------|-------------|
+| **Mapping Viewer** | View and search ID mapping information. |
+| **Mapping Comparison** | Compare two ID mapping files and identify changes. |
+
+---
+
+## File Support
+
+Insta Archive uses Android's native file picker and validates files before processing them.
+
+### JSON Files
+
+JSON-based tools only accept valid:
+
+```text
+*.json
+```

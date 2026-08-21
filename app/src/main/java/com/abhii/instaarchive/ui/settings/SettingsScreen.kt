@@ -214,9 +214,9 @@ fun SettingsScreen(
                 SettingRowItem(
                     icon = Icons.Outlined.Send,
                     title = "Telegram Channel",
-                    subtitle = "https://t.me/demo",
+                    subtitle = "Official Telegram Channel",
                     onClick = {
-                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/demo"))
+                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/abhiiarchieve"))
                         try {
                             context.startActivity(intent)
                         } catch (e: Exception) {
@@ -229,9 +229,9 @@ fun SettingsScreen(
                 SettingRowItem(
                     icon = Icons.Outlined.Code,
                     title = "GitHub Repository",
-                    subtitle = "https://github.com/demo",
+                    subtitle = "Official Github Repository",
                     onClick = {
-                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/demo"))
+                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/iabhii28/InstaArchive"))
                         try {
                             context.startActivity(intent)
                         } catch (e: Exception) {

@@ -39,17 +39,13 @@ fun ChangelogScreen(
         ) {
             item {
                 ChangelogCard(
-                    version = "v1.0 (Build 100)",
+                    version = "v1.0",
                     date = "Initial Release",
                     isLatest = true,
                     changes = listOf(
                         "Initial release of Insta Archive for Android.",
-                        "Native Kotlin & Jetpack Compose architecture.",
                         "Full support for MetaConfig mc_overrides.json and id_name_mapping parsing.",
-                        "Real Android Storage Access Framework (SAF) file pickers.",
-                        "10 developer tools: Merge Backup, Compare Backup, Backup Validator, Backup Cleaner, Backup Info, Mapping Viewer, JSON Viewer, JSON Formatter, JSON Creator, Compare Mapping.",
-                        "Pure AMOLED Black (#000000) and Crisp White theme modes.",
-                        "Room Database for persistent local metadata and DataStore preferences."
+                        "10 developer tools: Merge Backup, Compare Backup, Backup Validator, Backup Cleaner, Backup Info, Mapping Viewer, JSON Viewer, JSON Formatter, JSON Creator, Compare Mapping."
                     ),
                     padding = cardPadding
                 )

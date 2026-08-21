@@ -148,7 +148,7 @@ fun CompareBackupScreen(
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Icon(Icons.Outlined.FileOpen, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(modifier = Modifier.height(4.dp))
-                            Text(file1Name ?: "Select File A (Old)", fontSize = 12.sp, maxLines = 1)
+                            Text(file1Name ?: "Select Old File", fontSize = 12.sp, maxLines = 1)
                         }
                     }
 
@@ -167,7 +167,7 @@ fun CompareBackupScreen(
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Icon(Icons.Outlined.FileOpen, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(modifier = Modifier.height(4.dp))
-                            Text(file2Name ?: "Select File B (New)", fontSize = 12.sp, maxLines = 1)
+                            Text(file2Name ?: "Select New File", fontSize = 12.sp, maxLines = 1)
                         }
                     }
                 }
