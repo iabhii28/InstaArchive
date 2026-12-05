@@ -1,0 +1,13 @@
+{
+  "name": "Abhii Config V5.2",
+  "author": "Abhii",
+  "version": "v5.2",
+  "releaseInfo": "5 Dec 2026 ",
+  "description": "Abhii Config has officially crossed 10K+ downloads, crazy milestone frr. Thanks for all the love and support. Appreciate y'all for sticking around.",
+  "changelog": [
+    "Stories / Feed\n[ 2 ] New Fonts: enabled new font options across Stories and Feed for more text customization.",
+    "Profile / Highlights\n[ 1 ] Highlight Reordering: enabled long-press highlight reordering for easier profile customization.",
+    "Reels\n[ 1 ] Sort by Views: Added the option to sort Reels by view count.",
+    "Media / Quality\n[ 3 ] Ultra High Quality: enabled 2160p camera recording, beyond-4K image upload support, and Ultra HDR photo uploads for enhanced media quality."
+]
+}
