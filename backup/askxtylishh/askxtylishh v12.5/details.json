@@ -1,1 +1,15 @@
-
+{
+  "name": "Askxtylishh V12.5",
+  "author": "Askxtylishh",
+  "version": "v12.5",
+  "releaseInfo": "7 Dec 2026 ",
+  "description": "The Dm crash issue has been fixed. You can now use the updated backup",
+  "changelog": [
+    "Profile / Reels\n[ 1 ] Fixed Profile Reels scrolling issue for a smoother browsing experience.",
+    "Navigation\n[ 1 ] Floating Navigation Bar: Added a floating navigation bar in Direct and Feed.",
+    "Exclusive Features\n[ 1 ] All Exclusive Features: Included all exclusive features in one backup.",
+    "Animations\n[ 1 ] New Animations: Added new animations for an enhanced experience.",
+    "Posts / Stories\n[ 1 ] Post & Story Features: Included additional features for Posts and Stories.",
+    "Backup\n[ 1 ] All-in-One Backup: Everything included in one backup. No need to manually enable or disable flags — simply apply the backup and explore all the features."
+]
+}
