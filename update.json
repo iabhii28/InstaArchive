@@ -1,13 +1,13 @@
 {
-  "version": "1.2",
-  "title": "Insta Archive v1.1 Available",
-  "message": "A new update is available with improved tools and Store performance.",
+  "version": "1.1",
+  "title": "Update Available",
+  "message": "A new version of Insta Archive is ready with bug fixes and performance improvements.",
+  "releaseDate": "2026-12-07",
   "forceUpdate": false,
   "downloadUrl": "https://github.com/iabhii28/InstaArchive/releases/latest",
-  "releaseDate": "2026-12-05",
   "changelog": [
-    "Added JSON to ZIP and ZIP to JSON InstaPrime V1.0 support",
-    "Added Developer profile page and seasonal themes",
-    "Improved general JSON support across all tools"
+    "Improved app smoothness and startup speed",
+    "Auto-rename uploaded JSON to mc_overrides.json in JSON to ZIP",
+    "Strict id_name_mapping validation for local uploads"
   ]
 }
