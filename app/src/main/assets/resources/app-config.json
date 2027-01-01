@@ -1,0 +1,36 @@
+{
+  "appName": "Insta Archive",
+  "developer": {
+    "name": "Abhii",
+    "handle": "@iabhii28",
+    "avatar": "/assets/developer/abhii.jpg",
+    "githubUrl": "https://github.com/iabhii28",
+    "telegramHandle": "@abhiiarchieve",
+    "telegramUrl": "https://t.me/abhiiarchieve",
+    "sourceCodeUrl": "https://github.com/iabhii28/InstaArchive",
+    "sourceCodeLabel": "github.com/iabhii28/InstaArchive",
+    "donateUrl": "https://buymeacoffee.com/iabhii28"
+  },
+  "credits": [
+    {
+      "id": "instafel",
+      "title": "Instafel",
+      "url": "https://github.com/mamiiblt/instafel"
+    },
+    {
+      "id": "instaprime",
+      "title": "InstaPrime",
+      "url": "https://t.me/instaprimeofficial"
+    },
+    {
+      "id": "instaair",
+      "title": "InstaAir",
+      "url": "https://t.me/instaairofficial"
+    },
+    {
+      "id": "eclipse2",
+      "title": "Eclipse 2",
+      "url": "https://github.com/somilkhan/Eclipse-2"
+    }
+  ]
+}
